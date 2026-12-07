@@ -2,6 +2,23 @@
 
 You can see the changes made via the [commit log](https://github.com/themehybrid/hybrid-contracts/commits/master) for the latest release.
 
+## [3.0.0] - unreleased
+
+### Breaking
+
+- **Requires PHP 8.3.**
+  - **You'll notice:** Composer refuses to install on PHP 8.2.
+  - **Fix:** run PHP 8.3 or newer, or stay on 2.x.
+  - **Why:** Laravel 13, which this release tracks, needs PHP 8.3.
+
+### Changed
+
+- sync with https://github.com/illuminate/contracts/releases/tag/v13.45.0
+- sync with https://github.com/laravel/framework/releases/tag/v13.45.0
+  - `Config\Repository::all()` documents its return as `array<string, mixed>`.
+  - `Debug\ExceptionHandler` documents the optional `isReporting()`,
+    `buildContextForException()` and `shouldStopRetries()` methods.
+
 ## [2.0.4] - 2026-10-23
 
 ### Fixed

@@ -4,7 +4,7 @@ A Standalone package that provides general usage interfaces for the Hybrid Core 
 
 ## Requirements
 
-* PHP 8.2+.
+* PHP 8.3+.
 * [Composer](https://getcomposer.org/) for managing PHP dependencies.
 
 ## Copyright and License
