@@ -19,6 +19,10 @@ You can see the changes made via the [commit log](https://github.com/themehybrid
   - `Debug\ExceptionHandler` documents the optional `isReporting()`,
     `buildContextForException()` and `shouldStopRetries()` methods.
 
+### Added
+
+- `Hybrid\Contracts\Broadcasting\HasBroadcastChannel`. Eloquent models implement it, so hybrid-database loads without hybrid-broadcasting installed.
+
 ## [2.0.4] - 2026-10-23
 
 ### Fixed
