@@ -21,6 +21,10 @@ You can see the changes made via the [commit log](https://github.com/themehybrid
 
 ### Added
 
+- `Hybrid\Contracts\Core\ExceptionRenderer`: one method, `render( $throwable )`,
+  that returns an exception as an HTML string. Hybrid Core 8.0 uses a bound
+  renderer for its WordPress error page. The page prints the string as is, so
+  the renderer must escape it.
 - `Hybrid\Contracts\Broadcasting\HasBroadcastChannel`. Eloquent models implement it, so hybrid-database loads without hybrid-broadcasting installed.
 
 ## [2.0.4] - 2026-10-23
