@@ -2,7 +2,7 @@
 
 You can see the changes made via the [commit log](https://github.com/themehybrid/hybrid-contracts/commits/master) for the latest release.
 
-## [3.0.0] - unreleased
+## [3.0.0-alpha.1] - 2026-12-16
 
 ### Breaking
 
